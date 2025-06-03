@@ -8,6 +8,5 @@ This project helps students master C++ with:
 ## 🚀 Start Here
 - [C++ Learning Roadmap](./C++-Learning-Roadmap)
 - [How to Contribute](./How-to-Contribute)
-- [Mini Projects Ideas](./Mini-Project-Ideas)
 
 📚 Explore folders in the [main repo](https://github.com/talhawebguru/cpp-topicwise-practice)
